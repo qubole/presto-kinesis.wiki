@@ -1,5 +1,3 @@
-# Connector Configuration
- 
  To configure the Kinesis Connector, create a catalog properties file
  ``etc/catalog/kinesis.properties`` with the following contents,
  replacing the properties as appropriate.
