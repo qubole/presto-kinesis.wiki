@@ -1,5 +1,3 @@
-# Table Definitions
-
 Kinesis streams stores data as stream of bytes and leaves it to produceres and
 consumers to define how a message should be interpreted. For Presto, this data
 must be mapped into columns to allow queries against the data.
