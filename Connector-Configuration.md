@@ -1,11 +1,15 @@
- To configure the Kinesis Connector, create a catalog properties file
+You will need to add a Kinesis catalog to Presto by adding this line to ``${PRESTO_HOME}/etc/config.properties``.
+
+    datasources=jmx,hive,kinesis
+
+Next, to configure the Kinesis Connector, create a catalog properties file
  ``etc/catalog/kinesis.properties`` with the following contents,
  replacing the properties as appropriate.
  
     connector.name=kinesis
     kinesis.table-names=table1,table2
-    kinesis.access-key=<amazon-access-key>
-    kinesis.secret-key=<amazon-secret-key>
+    kinesis.access-key=<amazon-access-key> (optional)
+    kinesis.secret-key=<amazon-secret-key> (optional)
 
 The access and secret keys are optional. If they are not provided, the default credentials chain will be used to access the kinesis streams. The following configuration properties are available :
 
