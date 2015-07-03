@@ -84,7 +84,7 @@ end point 'kinesis.us-east-1.amazonaws.com'.
 For each Amazon Kinesis account, following availabe regions can be used:
 
 | Region name | Region| Endpoint |
-|-------------|-----------------|
+|-------------|-------|---------|
 |``us-east-1``|           US East (N. Virginia)|      kinesis.us-east-1.amazonaws.com |
 |``us-west-1`` |          US West (N. California)|    kinesis.us-west-1.amazonaws.com|
 |``us-west-2``|           US West (Oregon)     |      kinesis.us-west-2.amazonaws.com |
